@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    font-family: "Roboto", sans-serif;
+    background-color: #F5F5F5;
+    color: #F1F5F9;
+   
+}
+
+.main{
+    margin-left: 15%;
+     margin-right: 10% ;
+   
+}
+.header{
+    text-align: center;
+    margin-top: 20px;
+    /* color: #94A3B8 ; */
+    color: #2D3436;
+    
+}
+.header-child-p{
+    margin-right: 25%;
+    margin-left: 25%;
+    margin-top: 20px;
+    line-height: 1.4;
+    padding: 5px;
+    margin-bottom: 20px;
+
+}
+
+.main-card-div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+
+  
+}
+.card-one {
+    height: 330px;
+    width: 250px;
+    background-color: #1E293B;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+     box-shadow: 8px 8px 5px rgba(0, 0, 0, 0.1);
+   
+}
+.phone-img{
+    height: 200px;
+    width: 250px;
+    border-top-left-radius:10px ;
+    border-top-right-radius: 10px ;
+   
+    
+}
+.boy-img{
+    height: 30px;
+    width: 30px;
+}
+.boy-img:hover{
+    cursor: pointer;
+    border: 0.5px solid whitesmoke;
+    border-radius: 50px;
+
+}
+.card-one-cta{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5px;
+}
+.card-one-cta-child{
+    display: flex;
+    justify-content: space-between;
+}
+.card-one-cta-child2{
+    margin-right: 10px;
+}
+.card-one-cta-child2-button{
+    height: 30px;
+    margin-top: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  padding-right: 10px;
+    padding-left: 10px;
+    border: 1px solid rgb(31, 30, 30);
+    border-radius: 5px;
+    opacity: 0.8;
+   
+}
+.card-one-cta-child2-button:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+.card-one-h2-p {
+    padding: 5px;
+    margin-left: 5px;
+    text-align: justify;
+}
+.card-one-h2-p p {
+    margin-top: 5px;
+    font-size: 10px;
+    opacity: 0.8;
+    margin-right: 5px;
+}
+.card-one-h2-p h2 {
+    font-size: 15px;
+}
+.card-one-cta-child {
+    padding: 5px;
+}
+.card-one-cta-h2-p {
+    margin-left: 5px;
+}
+.card-one-cta-h2-p h2 {
+    font-size: 15px;
+}
+.card-one-cta-h2-p p{
+    font-size: 10px;
+    opacity: 0.8;
+}
